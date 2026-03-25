@@ -59,6 +59,7 @@ try {
         ],
         ius: [
                     'org.knime.features.database.extensions.sqlserver.driver.feature.group',
+                    'org.knime.features.database.deprecated.feature.group',
                     'org.knime.features.rest.feature.group'
                 ]
       ],
